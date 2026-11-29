@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:charcoal",
+    "minecraft:charcoal",
+    "minecraft:coal"
+  ],
+  "result": {
+    "count": 3,
+    "id": "minecraft:coal"
+  }
+}

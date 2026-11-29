@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:anvil",
+  "result": {
+    "id": "minecraft:chipped_anvil"
+  }
+}

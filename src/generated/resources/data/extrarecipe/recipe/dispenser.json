@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "minecraft:dropper",
+    "R": "#c:rods/wooden",
+    "S": "#c:strings"
+  },
+  "pattern": [
+    "SR ",
+    "SDR",
+    "SR "
+  ],
+  "result": {
+    "id": "minecraft:dispenser"
+  }
+}

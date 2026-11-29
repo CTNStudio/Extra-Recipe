@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": "minecraft:snowball"
+  },
+  "pattern": [
+    "SS"
+  ],
+  "result": {
+    "id": "minecraft:snow"
+  }
+}

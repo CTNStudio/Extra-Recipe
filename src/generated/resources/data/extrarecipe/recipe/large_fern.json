@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "F": "minecraft:fern"
+  },
+  "pattern": [
+    "F",
+    "F"
+  ],
+  "result": {
+    "id": "minecraft:large_fern"
+  }
+}

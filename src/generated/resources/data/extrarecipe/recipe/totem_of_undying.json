@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": "minecraft:gold_ingot",
+    "2": "minecraft:nether_star",
+    "3": "minecraft:emerald"
+  },
+  "pattern": [
+    "121",
+    "313",
+    " 1 "
+  ],
+  "result": {
+    "id": "minecraft:totem_of_undying"
+  }
+}

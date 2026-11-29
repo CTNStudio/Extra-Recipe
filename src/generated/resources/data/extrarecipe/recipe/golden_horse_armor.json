@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "#c:ingots/gold",
+    "L": "#c:leathers"
+  },
+  "pattern": [
+    "I I",
+    "ILI",
+    "I I"
+  ],
+  "result": {
+    "id": "minecraft:golden_horse_armor"
+  }
+}

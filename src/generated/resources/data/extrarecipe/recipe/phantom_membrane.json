@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#c:leathers",
+    "P": "minecraft:phantom_membrane"
+  },
+  "pattern": [
+    " L ",
+    "LPL",
+    " L "
+  ],
+  "result": {
+    "count": 5,
+    "id": "minecraft:phantom_membrane"
+  }
+}

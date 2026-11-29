@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": "minecraft:bone_meal",
+    "D": "minecraft:dead_bush",
+    "L": "minecraft:jungle_sapling"
+  },
+  "pattern": [
+    "LBL",
+    " D "
+  ],
+  "result": {
+    "id": "minecraft:jungle_leaves"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#c:stones",
+  "base": "minecraft:oak_slab",
+  "result": {
+    "id": "minecraft:petrified_oak_slab"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:quartz",
+    "minecraft:prismarine_shard",
+    "minecraft:lapis_lazuli"
+  ],
+  "result": {
+    "count": 3,
+    "id": "minecraft:prismarine_shard"
+  }
+}

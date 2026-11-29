@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": "#c:rods/wooden",
+    "S": "#c:strings"
+  },
+  "pattern": [
+    "RS ",
+    "R S",
+    "RS "
+  ],
+  "result": {
+    "id": "minecraft:bow"
+  }
+}

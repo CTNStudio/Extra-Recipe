@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "R": "#c:dusts/redstone",
+    "S": "#minecraft:stone_crafting_materials",
+    "r": "#c:rods/wooden"
+  },
+  "pattern": [
+    "R R",
+    "rRr",
+    "SSS"
+  ],
+  "result": {
+    "id": "minecraft:repeater"
+  }
+}
