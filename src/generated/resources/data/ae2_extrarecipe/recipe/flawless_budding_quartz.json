@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": "ae2:small_quartz_bud",
+    "C": "ae2:charged_certus_quartz_crystal",
+    "F": "ae2:flawed_budding_quartz"
+  },
+  "pattern": [
+    "CBC",
+    "BFB",
+    "CBC"
+  ],
+  "result": {
+    "id": "ae2:flawless_budding_quartz"
+  }
+}

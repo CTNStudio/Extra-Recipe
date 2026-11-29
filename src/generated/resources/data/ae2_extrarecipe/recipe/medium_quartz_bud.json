@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "ae2:large_quartz_bud",
+  "result": {
+    "id": "ae2:medium_quartz_bud"
+  }
+}

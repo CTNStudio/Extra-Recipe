@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "ae2:quartz_cluster",
+  "result": {
+    "count": 3,
+    "id": "ae2:charged_certus_quartz_crystal"
+  }
+}

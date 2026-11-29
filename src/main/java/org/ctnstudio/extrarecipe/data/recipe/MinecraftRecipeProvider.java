@@ -16,7 +16,7 @@ import java.util.concurrent.CompletableFuture;
 
 public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
     public MinecraftRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
-        super(registries, output, ExtraRecipe.MODID);
+        super(registries, output, "minecraft_" + ExtraRecipe.MODID);
     }
 
     @Override
@@ -573,7 +573,7 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
 
         @Override
         public @NonNull String getName() {
-            return "Extra Recipe Minecraft Recipee by Lazy Cat";
+            return "Extra Recipe Minecraft Recipes by Lazy Cat";
         }
     }
 }

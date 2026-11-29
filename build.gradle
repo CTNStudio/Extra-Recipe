@@ -93,6 +93,12 @@ dependencies {
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
     runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+
+    // GuiME
+    implementation "maven.modrinth:guideme:${guideme_version}"
+
+    // Applied Energistics 2
+    implementation "maven.modrinth:ae2:${ae2_version}"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
@@ -106,7 +112,8 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_version            : mod_version,
             mod_authors            : mod_authors,
             mod_description        : mod_description,
-            lazycat_version        : lazycat_version
+            lazycat_version        : lazycat_version,
+            ae2_version            : ae2_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties
