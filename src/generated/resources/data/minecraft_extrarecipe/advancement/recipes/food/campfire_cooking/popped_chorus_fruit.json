@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:popped_chorus_fruit"
+            "items": "minecraft:shulker_shell"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:campfire_cooking/shulker_shell"
+        "recipe": "minecraft_extrarecipe:campfire_cooking/popped_chorus_fruit"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft_extrarecipe:campfire_cooking/shulker_shell"
+      "minecraft_extrarecipe:campfire_cooking/popped_chorus_fruit"
     ]
   }
 }

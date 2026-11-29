@@ -3,8 +3,8 @@
   "category": "food",
   "cookingtime": 600,
   "experience": 0.1,
-  "ingredient": "minecraft:popped_chorus_fruit",
+  "ingredient": "minecraft:shulker_shell",
   "result": {
-    "id": "minecraft:shulker_shell"
+    "id": "minecraft:popped_chorus_fruit"
   }
 }

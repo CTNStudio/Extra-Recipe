@@ -54,7 +54,7 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
     }
 
     private void campfireCooking() {
-        campfireCooking(Items.SHULKER_SHELL, Items.POPPED_CHORUS_FRUIT).save();
+        campfireCooking(Items.POPPED_CHORUS_FRUIT, Items.SHULKER_SHELL).save();
         campfireCooking(Items.WATER_BUCKET, Items.BUCKET).save();
         campfireCooking(Items.POWDER_SNOW_BUCKET, Items.WATER_BUCKET).save();
     }
@@ -247,18 +247,6 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
                 Items.CHAINMAIL_CHESTPLATE,
                 Items.CHAINMAIL_LEGGINGS,
                 Items.CHAINMAIL_BOOTS)
-                .save();
-
-        shaped(Items.ELYTRA)
-                .pattern("ESE")
-                .pattern("PeP")
-                .pattern("P P")
-                .define('E', Items.ENDER_EYE)
-                .define('S', Items.SHULKER_SHELL)
-                .define('P', Items.PHANTOM_MEMBRANE)
-                .define('e', Items.ELYTRA)
-                .category(RecipeCategory.COMBAT)
-                .count(2)
                 .save();
 
         shaped(Items.TOTEM_OF_UNDYING)
