@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": {
-    "tag": "minecraft:decorated_pot_ingredients"
-  },
-  "result": "minecraft:miner_pottery_shard",
-  "count": 1
-}
