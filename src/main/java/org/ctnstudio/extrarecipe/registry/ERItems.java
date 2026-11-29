@@ -1,4 +1,4 @@
-﻿package org.ctnstudio.extrarecipe.registry;
+package org.ctnstudio.extrarecipe.registry;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.ctnstudio.extrarecipe.ExtraRecipe;
