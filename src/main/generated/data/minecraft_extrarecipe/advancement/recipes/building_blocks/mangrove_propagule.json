@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:mangrove_propagule"
+        "recipes": "minecraft_extrarecipe:mangrove_propagule"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

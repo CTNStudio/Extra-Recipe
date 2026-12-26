@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:blasting/bell"
+        "recipes": "minecraft_extrarecipe:blasting/bell"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

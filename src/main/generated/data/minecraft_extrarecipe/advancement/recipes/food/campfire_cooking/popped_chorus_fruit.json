@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:campfire_cooking/popped_chorus_fruit"
+        "recipes": "minecraft_extrarecipe:campfire_cooking/popped_chorus_fruit"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

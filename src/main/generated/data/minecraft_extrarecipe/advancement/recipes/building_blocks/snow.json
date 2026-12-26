@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:snow"
+        "recipes": "minecraft_extrarecipe:snow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

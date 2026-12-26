@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:brown_mushroom_block"
+        "recipes": "minecraft_extrarecipe:brown_mushroom_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

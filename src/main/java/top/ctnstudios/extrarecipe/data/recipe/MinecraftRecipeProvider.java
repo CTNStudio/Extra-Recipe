@@ -501,7 +501,7 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
                 .requires(Items.GLOWSTONE)
                 .count(4)
                 .save();
-        shapeless(Items.GRAY_DYE)
+        shapeless(Items.DYE.gray())
                 .requires(Items.GUNPOWDER)
                 .save();
 
@@ -532,15 +532,15 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
                 .count(4)
                 .save();
 
-        shapeless(Items.RED_DYE)
+        shapeless(Items.DYE.red())
                 .requires(Items.NETHER_WART)
                 .idForm(Items.NETHER_WART)
                 .save();
-        shapeless(Items.RED_DYE)
+        shapeless(Items.DYE.red())
                 .requires(Items.SPIDER_EYE)
                 .idForm(Items.SPIDER_EYE)
                 .save();
-        shapeless(Items.RED_DYE)
+        shapeless(Items.DYE.red())
                 .requires(Items.SWEET_BERRIES)
                 .idForm(Items.SWEET_BERRIES)
                 .save();

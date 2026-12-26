@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:cherry_sapling"
+        "recipes": "minecraft_extrarecipe:cherry_sapling"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

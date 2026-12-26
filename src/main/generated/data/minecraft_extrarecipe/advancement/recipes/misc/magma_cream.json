@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:magma_cream"
+        "recipes": "minecraft_extrarecipe:magma_cream"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

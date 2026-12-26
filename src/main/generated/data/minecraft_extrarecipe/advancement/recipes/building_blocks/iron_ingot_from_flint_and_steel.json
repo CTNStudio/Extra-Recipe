@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:iron_ingot_from_flint_and_steel"
+        "recipes": "minecraft_extrarecipe:iron_ingot_from_flint_and_steel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

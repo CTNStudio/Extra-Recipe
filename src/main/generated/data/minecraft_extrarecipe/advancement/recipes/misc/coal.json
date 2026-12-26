@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:coal"
+        "recipes": "minecraft_extrarecipe:coal"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:poisonous_potato"
+        "recipes": "minecraft_extrarecipe:poisonous_potato"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

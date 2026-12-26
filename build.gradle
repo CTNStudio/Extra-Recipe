@@ -71,7 +71,7 @@ dependencies {
 
     // Mod Menu
     implementation("com.terraformersmc:modmenu:${modmenu_version}")
-    implementation("eu.pb4:placeholder-api:${placeholder_api_version}+26.1")
+    implementation("eu.pb4:placeholder-api:${placeholder_api_version}+26.3")
 }
 
 processResources {

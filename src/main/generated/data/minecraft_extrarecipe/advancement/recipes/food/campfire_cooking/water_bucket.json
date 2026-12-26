@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:campfire_cooking/water_bucket"
+        "recipes": "minecraft_extrarecipe:campfire_cooking/water_bucket"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

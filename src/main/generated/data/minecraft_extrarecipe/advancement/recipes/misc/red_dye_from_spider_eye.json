@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:red_dye_from_spider_eye"
+        "recipes": "minecraft_extrarecipe:red_dye_from_spider_eye"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

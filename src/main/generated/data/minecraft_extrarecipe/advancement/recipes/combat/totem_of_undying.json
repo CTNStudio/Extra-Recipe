@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:totem_of_undying"
+        "recipes": "minecraft_extrarecipe:totem_of_undying"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

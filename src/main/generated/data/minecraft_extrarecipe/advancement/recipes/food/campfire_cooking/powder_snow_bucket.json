@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:campfire_cooking/powder_snow_bucket"
+        "recipes": "minecraft_extrarecipe:campfire_cooking/powder_snow_bucket"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

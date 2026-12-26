@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:sponge"
+        "recipes": "minecraft_extrarecipe:sponge"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

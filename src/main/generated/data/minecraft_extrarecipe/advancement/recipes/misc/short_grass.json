@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:short_grass"
+        "recipes": "minecraft_extrarecipe:short_grass"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:chainmail_boots"
+        "recipes": "minecraft_extrarecipe:chainmail_boots"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

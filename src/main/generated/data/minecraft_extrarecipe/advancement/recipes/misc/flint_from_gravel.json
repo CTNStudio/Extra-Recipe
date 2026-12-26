@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:flint_from_gravel"
+        "recipes": "minecraft_extrarecipe:flint_from_gravel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

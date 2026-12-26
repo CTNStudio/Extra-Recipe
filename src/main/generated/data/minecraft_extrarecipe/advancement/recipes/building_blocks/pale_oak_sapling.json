@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:pale_oak_sapling"
+        "recipes": "minecraft_extrarecipe:pale_oak_sapling"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

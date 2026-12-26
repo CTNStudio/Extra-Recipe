@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:iron_horse_armor"
+        "recipes": "minecraft_extrarecipe:iron_horse_armor"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:prismarine_crystals"
+        "recipes": "minecraft_extrarecipe:prismarine_crystals"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

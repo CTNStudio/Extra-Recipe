@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:red_dye_from_sweet_berries"
+        "recipes": "minecraft_extrarecipe:red_dye_from_sweet_berries"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

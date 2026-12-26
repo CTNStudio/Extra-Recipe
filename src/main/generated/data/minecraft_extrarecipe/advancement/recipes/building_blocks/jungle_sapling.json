@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:jungle_sapling"
+        "recipes": "minecraft_extrarecipe:jungle_sapling"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

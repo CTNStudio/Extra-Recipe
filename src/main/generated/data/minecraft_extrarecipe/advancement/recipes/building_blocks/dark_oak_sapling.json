@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:dark_oak_sapling"
+        "recipes": "minecraft_extrarecipe:dark_oak_sapling"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
