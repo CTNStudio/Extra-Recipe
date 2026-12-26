@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "extrarecipe",
+	"version": "${version}",
+	"name": "Extra Recipe",
+	"description": "Added more recipes for the vanilla and other mods!",
+	"authors": [
+		"CTN Studio",
+		"Black_Moss",
+		"RawDiamondMC"
+	],
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/extra-recipe",
+		"sources": "https://github.com/CTNStudio/Extra-Recipe",
+		"issues": "https://github.com/CTNStudio/Extra-Recipe/issues"
+	},
+	"license": "MIT",
+	"icon": "logo.png",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-datagen": [
+			"top.ctnstudios.extrarecipe.client.ExtraRecipeDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"lazycat": "*"
+	}
+}
