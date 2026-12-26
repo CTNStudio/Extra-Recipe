@@ -26,6 +26,16 @@ repositories {
         name = 'Curse Maven'
         url = 'https://cursemaven.com'
     }
+
+    maven {
+        name = "Nucleoid"
+        url = "https://maven.nucleoid.xyz/"
+    }
+    
+    maven {
+        name = "Terraformers"
+        url = "https://maven.terraformersmc.com/"
+    }
 }
 
 loom {
@@ -46,11 +56,6 @@ fabricApi {
     }
 }
 
-sourceSets.main.resources {
-    srcDir('src/generated/resources')
-    exclude('**/.cache/')
-}
-
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
@@ -63,6 +68,10 @@ dependencies {
     compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-fabric-api:${jei_version}"
     runtimeOnly "mezz.jei:jei-${minecraft_version}-fabric:${jei_version}"
+
+    // Mod Menu
+    implementation("com.terraformersmc:modmenu:${modmenu_version}")
+    implementation("eu.pb4:placeholder-api:${placeholder_api_version}+26.1")
 }
 
 processResources {
@@ -87,10 +96,11 @@ java {
 }
 
 tasks.named('jar', Jar).configure {
-    archiveFileName = "${mod_id}-${mod_version}-Fabric-${minecraft_version}.jar"
+    def id = project.mod_id
+    archiveFileName = "${id}-${project.mod_version}-Fabric-${project.minecraft_version}.jar"
 
     from('LICENSE.md') {
-        rename { "${it}_${mod_id}" }
+        rename { "${it}_${id}" }
     }
 }
 
