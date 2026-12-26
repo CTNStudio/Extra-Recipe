@@ -14,7 +14,7 @@ import org.ctnstudio.extrarecipe.data.recipe.MinecraftRecipeProvider;
 public class ExtraRecipe {
     public static final String MODID = "extrarecipe";
 
-    public static Identifier identifier(String path) {
+    public static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(MODID, path);
     }
 
