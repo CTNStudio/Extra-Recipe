@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:dispenser"
+        "recipes": "minecraft_extrarecipe:dispenser"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

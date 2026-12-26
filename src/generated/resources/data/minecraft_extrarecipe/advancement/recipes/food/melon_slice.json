@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:melon_slice"
+        "recipes": "minecraft_extrarecipe:melon_slice"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

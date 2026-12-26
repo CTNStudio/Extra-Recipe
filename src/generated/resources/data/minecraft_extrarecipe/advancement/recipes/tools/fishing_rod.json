@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:fishing_rod"
+        "recipes": "minecraft_extrarecipe:fishing_rod"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

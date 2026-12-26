@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:tall_grass"
+        "recipes": "minecraft_extrarecipe:tall_grass"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

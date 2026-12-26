@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:shulker_box"
+        "recipes": "minecraft_extrarecipe:shulker_box"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:smelting/redstone"
+        "recipes": "minecraft_extrarecipe:smelting/redstone"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

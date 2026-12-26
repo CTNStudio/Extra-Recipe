@@ -4,13 +4,13 @@
   "key": {
     "B": "minecraft:bone_meal",
     "D": "minecraft:dead_bush",
-    "L": "minecraft:mangrove_propagule"
+    "L": "minecraft:mangrove_leaves"
   },
   "pattern": [
     "LBL",
     " D "
   ],
   "result": {
-    "id": "minecraft:mangrove_leaves"
+    "id": "minecraft:mangrove_propagule"
   }
 }

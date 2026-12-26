@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:flint"
+        "recipes": "minecraft_extrarecipe:flint"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

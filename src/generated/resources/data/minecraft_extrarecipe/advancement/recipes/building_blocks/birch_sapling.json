@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "ae2:medium_quartz_bud"
+            "items": "minecraft:birch_leaves"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ae2_extrarecipe:small_quartz_bud_from_large_quartz_bud"
+        "recipes": "minecraft_extrarecipe:birch_sapling"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "ae2_extrarecipe:small_quartz_bud_from_large_quartz_bud"
+      "minecraft_extrarecipe:birch_sapling"
     ]
   }
 }

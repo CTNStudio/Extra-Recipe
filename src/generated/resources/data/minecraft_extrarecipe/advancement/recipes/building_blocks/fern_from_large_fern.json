@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:fern_from_large_fern"
+        "recipes": "minecraft_extrarecipe:fern_from_large_fern"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

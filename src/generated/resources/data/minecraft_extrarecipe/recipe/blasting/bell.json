@@ -1,6 +1,5 @@
 {
   "type": "minecraft:blasting",
-  "category": "misc",
   "cookingtime": 900,
   "experience": 9.0,
   "ingredient": "minecraft:gold_ingot",

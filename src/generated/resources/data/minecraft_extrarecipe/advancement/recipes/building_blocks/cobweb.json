@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:cobweb"
+        "recipes": "minecraft_extrarecipe:cobweb"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

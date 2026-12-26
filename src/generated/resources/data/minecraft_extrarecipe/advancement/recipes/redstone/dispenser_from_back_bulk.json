@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:dispenser_from_back_bulk"
+        "recipes": "minecraft_extrarecipe:dispenser_from_back_bulk"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

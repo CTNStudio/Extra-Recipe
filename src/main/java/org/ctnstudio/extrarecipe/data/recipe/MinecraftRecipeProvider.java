@@ -1,22 +1,18 @@
 package org.ctnstudio.extrarecipe.data.recipe;
 
 import com.blackmoss.lazycat.recipe.LazyCatRecipeProvider;
-import net.minecraft.core.HolderLookup;
-import net.minecraft.data.PackOutput;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Recipe;
 import net.neoforged.neoforge.common.Tags;
 import org.ctnstudio.extrarecipe.ExtraRecipe;
-import org.jspecify.annotations.NonNull;
-
-import java.util.concurrent.CompletableFuture;
 
 public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
-    public MinecraftRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
-        super(registries, output, "minecraft_" + ExtraRecipe.MODID);
+    public MinecraftRecipeProvider(BootstrapContext<Recipe<?>> recipeOutput, BootstrapContext<Advancement> advancementOutput) {
+        super(recipeOutput, advancementOutput, "minecraft_" + ExtraRecipe.MODID);
     }
 
     @Override
@@ -82,7 +78,7 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
     private void smithing() {
         smithing(Items.PETRIFIED_OAK_SLAB)
                 .base(Items.OAK_SLAB)
-                .addition(Tags.Items.STONES)
+                .addition(Tags.BlockItems.STONES)
                 .save();
     }
 
@@ -384,7 +380,7 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
         shaped(Items.SHULKER_BOX)
                 .pattern("SCS")
                 .define('S', Items.SHULKER_SHELL)
-                .define('C', Tags.Items.CHESTS)
+                .define('C', Tags.BlockItems.CHESTS)
                 .save();
 
         shaped(Items.PHANTOM_MEMBRANE)
@@ -504,7 +500,7 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
                 .requires(Items.GLOWSTONE)
                 .count(4)
                 .save();
-        shapeless(Items.GRAY_DYE)
+        shapeless(Items.DYE.gray())
                 .requires(Items.GUNPOWDER)
                 .save();
 
@@ -535,33 +531,17 @@ public final class MinecraftRecipeProvider extends LazyCatRecipeProvider {
                 .count(4)
                 .save();
 
-        shapeless(Items.RED_DYE)
+        shapeless(Items.DYE.red())
                 .requires(Items.NETHER_WART)
                 .idForm(Items.NETHER_WART)
                 .save();
-        shapeless(Items.RED_DYE)
+        shapeless(Items.DYE.red())
                 .requires(Items.SPIDER_EYE)
                 .idForm(Items.SPIDER_EYE)
                 .save();
-        shapeless(Items.RED_DYE)
+        shapeless(Items.DYE.red())
                 .requires(Items.SWEET_BERRIES)
                 .idForm(Items.SWEET_BERRIES)
                 .save();
-    }
-
-    public static final class Runner extends RecipeProvider.Runner {
-        public Runner(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
-            super(output, registries);
-        }
-
-        @Override
-        protected @NonNull RecipeProvider createRecipeProvider(HolderLookup.@NonNull Provider registries, @NonNull RecipeOutput output) {
-            return new MinecraftRecipeProvider(registries, output);
-        }
-
-        @Override
-        public @NonNull String getName() {
-            return "Extra Recipe Minecraft Recipes by Lazy Cat";
-        }
     }
 }

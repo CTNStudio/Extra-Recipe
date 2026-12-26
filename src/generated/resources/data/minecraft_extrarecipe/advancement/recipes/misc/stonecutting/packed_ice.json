@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:dark_oak_sapling"
+            "items": "minecraft:blue_ice"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:dark_oak_leaves"
+        "recipes": "minecraft_extrarecipe:stonecutting/packed_ice"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft_extrarecipe:dark_oak_leaves"
+      "minecraft_extrarecipe:stonecutting/packed_ice"
     ]
   }
 }

@@ -3,19 +3,15 @@ package org.ctnstudio.extrarecipe.data.recipe;
 import appeng.core.definitions.AEBlocks;
 import appeng.core.definitions.AEItems;
 import com.blackmoss.lazycat.recipe.LazyCatRecipeProvider;
-import net.minecraft.core.HolderLookup;
-import net.minecraft.data.PackOutput;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.crafting.Recipe;
 import org.ctnstudio.extrarecipe.ExtraRecipe;
-import org.jspecify.annotations.NonNull;
-
-import java.util.concurrent.CompletableFuture;
 
 public final class AppliedEnergistics2RecipeProvider extends LazyCatRecipeProvider {
-    public AppliedEnergistics2RecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
-        super(registries, output, "ae2_" + ExtraRecipe.MODID);
+    public AppliedEnergistics2RecipeProvider(BootstrapContext<Recipe<?>> recipeOutput, BootstrapContext<Advancement> advancementOutput) {
+        super(recipeOutput, advancementOutput, "ae2_" + ExtraRecipe.MODID);
     }
 
     @Override
@@ -39,21 +35,5 @@ public final class AppliedEnergistics2RecipeProvider extends LazyCatRecipeProvid
         stonecutting(AEItems.CERTUS_QUARTZ_CRYSTAL_CHARGED, AEBlocks.QUARTZ_CLUSTER)
                 .count(3)
                 .save();
-    }
-
-    public static final class Runner extends RecipeProvider.Runner {
-        public Runner(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
-            super(output, registries);
-        }
-
-        @Override
-        protected @NonNull RecipeProvider createRecipeProvider(HolderLookup.@NonNull Provider registries, @NonNull RecipeOutput output) {
-            return new AppliedEnergistics2RecipeProvider(registries, output);
-        }
-
-        @Override
-        public @NonNull String getName() {
-            return "Extra Recipe Applied Energistics 2 Recipes by Lazy Cat";
-        }
     }
 }

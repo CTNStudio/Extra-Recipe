@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:mangrove_propagule"
+            "items": "minecraft:spruce_leaves"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:mangrove_leaves"
+        "recipes": "minecraft_extrarecipe:spruce_sapling"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft_extrarecipe:mangrove_leaves"
+      "minecraft_extrarecipe:spruce_sapling"
     ]
   }
 }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:cauldron_from_cauldron"
+        "recipes": "minecraft_extrarecipe:cauldron_from_cauldron"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:nether_wart"
+        "recipes": "minecraft_extrarecipe:nether_wart"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

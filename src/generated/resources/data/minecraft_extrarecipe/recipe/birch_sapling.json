@@ -4,13 +4,13 @@
   "key": {
     "B": "minecraft:bone_meal",
     "D": "minecraft:dead_bush",
-    "L": "minecraft:spruce_sapling"
+    "L": "minecraft:birch_leaves"
   },
   "pattern": [
     "LBL",
     " D "
   ],
   "result": {
-    "id": "minecraft:spruce_leaves"
+    "id": "minecraft:birch_sapling"
   }
 }

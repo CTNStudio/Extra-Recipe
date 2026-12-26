@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:spruce_sapling"
+            "items": "ae2:large_quartz_bud"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:spruce_leaves"
+        "recipes": "ae2_extrarecipe:stonecutting/small_quartz_bud_from_certus_quartz_crystal"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft_extrarecipe:spruce_leaves"
+      "ae2_extrarecipe:stonecutting/small_quartz_bud_from_certus_quartz_crystal"
     ]
   }
 }

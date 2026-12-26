@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:smelting/iron_ingot"
+        "recipes": "minecraft_extrarecipe:smelting/iron_ingot"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

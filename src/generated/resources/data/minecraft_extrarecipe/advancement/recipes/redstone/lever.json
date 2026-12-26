@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:lever"
+        "recipes": "minecraft_extrarecipe:lever"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

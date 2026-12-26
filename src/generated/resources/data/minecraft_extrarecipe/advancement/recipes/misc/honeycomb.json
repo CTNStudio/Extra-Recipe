@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:honeycomb"
+        "recipes": "minecraft_extrarecipe:honeycomb"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

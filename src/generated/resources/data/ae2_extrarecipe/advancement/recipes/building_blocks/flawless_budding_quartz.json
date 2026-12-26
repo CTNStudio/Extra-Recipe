@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ae2_extrarecipe:flawless_budding_quartz"
+        "recipes": "ae2_extrarecipe:flawless_budding_quartz"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

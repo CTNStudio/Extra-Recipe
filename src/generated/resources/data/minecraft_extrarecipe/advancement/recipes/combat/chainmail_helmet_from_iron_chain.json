@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:chainmail_helmet_from_iron_chain"
+        "recipes": "minecraft_extrarecipe:chainmail_helmet_from_iron_chain"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

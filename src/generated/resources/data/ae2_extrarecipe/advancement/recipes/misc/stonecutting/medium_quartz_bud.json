@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:anvil"
+            "items": "ae2:large_quartz_bud"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:damaged_anvil"
+        "recipes": "ae2_extrarecipe:stonecutting/medium_quartz_bud"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft_extrarecipe:damaged_anvil"
+      "ae2_extrarecipe:stonecutting/medium_quartz_bud"
     ]
   }
 }

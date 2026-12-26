@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:bow"
+        "recipes": "minecraft_extrarecipe:bow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

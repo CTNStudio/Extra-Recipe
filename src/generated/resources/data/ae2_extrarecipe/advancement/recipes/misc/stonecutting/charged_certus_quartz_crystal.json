@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ae2_extrarecipe:charged_certus_quartz_crystal"
+        "recipes": "ae2_extrarecipe:stonecutting/charged_certus_quartz_crystal"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "ae2_extrarecipe:charged_certus_quartz_crystal"
+      "ae2_extrarecipe:stonecutting/charged_certus_quartz_crystal"
     ]
   }
 }

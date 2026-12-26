@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:pale_oak_sapling"
+            "items": "minecraft:pale_oak_leaves"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:pale_oak_leaves"
+        "recipes": "minecraft_extrarecipe:pale_oak_sapling"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft_extrarecipe:pale_oak_leaves"
+      "minecraft_extrarecipe:pale_oak_sapling"
     ]
   }
 }

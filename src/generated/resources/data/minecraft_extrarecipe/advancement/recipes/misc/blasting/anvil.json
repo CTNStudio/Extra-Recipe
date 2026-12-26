@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft_extrarecipe:blasting/anvil"
+        "recipes": "minecraft_extrarecipe:blasting/anvil"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

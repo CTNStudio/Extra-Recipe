@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "ae2:certus_quartz_crystal"
+            "items": "minecraft:chipped_anvil"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ae2_extrarecipe:large_quartz_bud"
+        "recipes": "minecraft_extrarecipe:stonecutting/damaged_anvil"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "ae2_extrarecipe:large_quartz_bud"
+      "minecraft_extrarecipe:stonecutting/damaged_anvil"
     ]
   }
 }
