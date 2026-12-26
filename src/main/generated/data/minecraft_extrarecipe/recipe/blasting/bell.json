@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 900,
+  "experience": 9.0,
+  "ingredient": "minecraft:gold_ingot",
+  "result": {
+    "count": 7,
+    "id": "minecraft:bell"
+  }
+}

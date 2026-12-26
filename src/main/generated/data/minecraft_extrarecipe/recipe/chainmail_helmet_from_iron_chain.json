@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:iron_chain"
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:chainmail_helmet"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "G": "minecraft:short_grass"
+  },
+  "pattern": [
+    "G",
+    "G"
+  ],
+  "result": {
+    "id": "minecraft:tall_grass"
+  }
+}

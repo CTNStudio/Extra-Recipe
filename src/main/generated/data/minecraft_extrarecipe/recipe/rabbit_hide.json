@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:leathers"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:rabbit_hide"
+  }
+}

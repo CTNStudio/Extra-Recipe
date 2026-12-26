@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potato",
+    "minecraft:bone_meal"
+  ],
+  "result": {
+    "id": "minecraft:poisonous_potato"
+  }
+}

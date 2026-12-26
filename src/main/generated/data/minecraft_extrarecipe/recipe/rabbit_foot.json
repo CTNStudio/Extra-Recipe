@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:rabbit_hide"
+  },
+  "pattern": [
+    "R R",
+    " R "
+  ],
+  "result": {
+    "id": "minecraft:rabbit_foot"
+  }
+}

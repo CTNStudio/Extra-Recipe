@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.1,
+  "ingredient": "minecraft:water_bucket",
+  "result": {
+    "id": "minecraft:powder_snow_bucket"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "R": "minecraft:redstone",
+    "S": "#c:rods/wooden"
+  },
+  "pattern": [
+    "S",
+    "R"
+  ],
+  "result": {
+    "id": "minecraft:redstone_torch"
+  }
+}

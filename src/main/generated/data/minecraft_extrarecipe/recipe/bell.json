@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "G": "minecraft:gold_block",
+    "R": "#c:rods/wooden",
+    "S": "minecraft:stone_slab"
+  },
+  "pattern": [
+    "SRS",
+    "SGS"
+  ],
+  "result": {
+    "id": "minecraft:bell"
+  }
+}
